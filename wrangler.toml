@@ -1,0 +1,7 @@
+name = "hirose-egg-tracker-worker"
+main = "world.js"
+compatibility_date = "2026-11-29"
+
+[[kv_namespaces]]
+binding = "EGG_KV"
+id = "f18f72712c774adcbc7f2c31006379ce"
