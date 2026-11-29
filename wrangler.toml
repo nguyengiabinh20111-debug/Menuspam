@@ -1,5 +1,5 @@
 name = "menuspam"
-main = "world.js"
+main = "worker.js"
 compatibility_date = "2026-11-29"
 
 [[kv_namespaces]]
